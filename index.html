@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WorkFlow Pro – Business Automation Tools</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-flex">
+        <h1 class="logo">WorkFlow<span>Pro</span></h1>
+        <button
+          class="hamburger"
+          id="menuToggle"
+          aria-label="Open Menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="desktop-nav">
+          <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#stats">Stats</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button class="btn-primary" id="openModal">Request Demo</button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <!-- Slide-down mobile menu -->
+      <nav id="mobileMenu" class="mobile-menu" aria-hidden="true">
+        <ul>
+          <li><a href="#features" class="mobile-link">Features</a></li>
+          <li><a href="#how-it-works" class="mobile-link">How It Works</a></li>
+          <li><a href="#stats" class="mobile-link">Stats</a></li>
+          <li><a href="#contact" class="mobile-link">Contact</a></li>
+          <li>
+            <button class="btn-primary w-100" id="openModalMobile">
+              Request Demo
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="badge-icon">⚡</span>
+            <span>Trusted by 150+ businesses</span>
+          </div>
+          <h1 class="hero-title">
+            Automate Your Business
+            <span class="gradient-text">Workflows</span>
+          </h1>
+          <p class="hero-description">
+            Stop wasting time on repetitive tasks. WorkFlow Pro automates your
+            daily processes so you can focus on growing your business.
+          </p>
+          <div class="hero-cta">
+            <button class="btn-primary" id="openModalHero">
+              Start Free Trial
+            </button>
+            <button class="btn-secondary" id="scrollFeatures">
+              <span class="play-icon">▶</span>
+              Watch Demo
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="mini-stat">
+              <span class="stat-number">5min</span>
+              <span class="stat-label">Setup Time</span>
+            </div>
+            <div class="mini-stat">
+              <span class="stat-number">99%</span>
+              <span class="stat-label">Uptime</span>
+            </div>
+            <div class="mini-stat">
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">Support</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="dashboard-mockup">
+            <div class="mockup-header">
+              <div class="mockup-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup-title">WorkFlow Pro Dashboard</div>
+            </div>
+            <div class="mockup-content">
+              <div class="workflow-card">
+                <div class="workflow-icon">📧</div>
+                <div class="workflow-text">
+                  <div class="workflow-title">Email Automation</div>
+                  <div class="workflow-status">Active</div>
+                </div>
+              </div>
+              <div class="workflow-card">
+                <div class="workflow-icon">📊</div>
+                <div class="workflow-text">
+                  <div class="workflow-title">Data Sync</div>
+                  <div class="workflow-status">Running</div>
+                </div>
+              </div>
+              <div class="workflow-card">
+                <div class="workflow-icon">🔔</div>
+                <div class="workflow-text">
+                  <div class="workflow-title">Notifications</div>
+                  <div class="workflow-status">Active</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features section">
+      <div class="container">
+        <h3 class="section-title">What We Offer</h3>
+        <div class="grid features-grid">
+          <div class="card fade-in">
+            <img src="assets/images/task-automation.png" alt="Automation" />
+            <h4>Task Automation</h4>
+            <p>
+              Set up simple rules to handle routine tasks automatically, so you
+              can focus on what matters most.
+            </p>
+          </div>
+          <div class="card fade-in">
+            <img src="assets/images/reports.png" alt="Analytics" />
+            <h4>Simple Reports</h4>
+            <p>
+              Get clear charts and reports that show how your business is
+              performing each month.
+            </p>
+          </div>
+          <div class="card fade-in">
+            <img src="assets/images/data-protection.png" alt="Security" />
+            <h4>Data Protection</h4>
+            <p>
+              Your information is safe with us. We use industry-standard
+              security to protect your business data.
+            </p>
+          </div>
+          <div class="card fade-in">
+            <img src="assets/images/integration.png" alt="Integrations" />
+            <h4>Easy Connections</h4>
+            <p>
+              Works with the tools you already use like Gmail, Google Drive, and
+              other popular business apps.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works section">
+      <div class="container">
+        <h3 class="section-title">How It Works</h3>
+        <div class="steps-container">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-icon">
+              <img src="assets/images/connect-apps.png" alt="Connect apps" />
+            </div>
+            <h4>Connect Your Apps</h4>
+            <p>
+              Link your favorite business tools like Gmail, Google Drive, and
+              other apps you already use.
+            </p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-icon">
+              <img src="assets/images/automation.png" alt="Set rules" />
+            </div>
+            <h4>Set Simple Rules</h4>
+            <p>
+              Create easy automation rules with our simple interface - no coding
+              required.
+            </p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-icon">
+              <img src="assets/images/watch.png" alt="Relax" />
+            </div>
+            <h4>Relax & Watch</h4>
+            <p>
+              Your workflows run automatically in the background, saving you
+              time every day.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stats" class="stats section">
+      <div class="container stats-content">
+        <h3 class="section-title">Our Track Record</h3>
+        <div class="grid stats-grid">
+          <div class="stat">
+            <span class="counter" data-target="150">0</span><span>+</span>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat">
+            <span class="counter" data-target="5000">0</span><span>+</span>
+            <p>Tasks Automated</p>
+          </div>
+          <div class="stat">
+            <span class="counter" data-target="99">0</span><span>%</span>
+            <p>Customer Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="container contact-content">
+        <h3 class="section-title">Get in Touch</h3>
+        <p>
+          Want to see how WorkFlow Pro can help your business? Schedule a quick
+          demo to get started.
+        </p>
+        <div style="margin-top: 2rem">
+          <button class="btn-primary" id="openModalBottom">Request Demo</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2025 WorkFlow Pro. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Modal -->
+    <div
+      id="demoModal"
+      class="modal hidden"
+      aria-hidden="true"
+      role="dialog"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-content">
+        <span class="close" id="closeModal" aria-label="Close">&times;</span>
+        <h3 id="modalTitle">Request a Demo</h3>
+        <form id="demoForm">
+          <label>Name</label>
+          <input type="text" placeholder="Your name" required />
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com" required />
+          <button type="submit" class="btn-primary w-full">
+            Submit Request
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
